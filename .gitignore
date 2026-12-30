@@ -1,0 +1,23 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+build/
+pubspec.lock
+
+# Firebase config - generate locally with `flutterfire configure`,
+# never commit real project keys
+lib/firebase_options.dart
+google-services.json
+GoogleService-Info.plist
+firebase.json
+.firebaserc
+
+# Secrets / local config
+.env
+*.keystore
+key.properties
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
